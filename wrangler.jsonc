@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "wordlist",
+  "main": "./src/server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Unknown paths serve index.html so client-side routes work.
+    "not_found_handling": "single-page-application",
+    // API requests always reach the Worker, never index.html.
+    "run_worker_first": ["/api/*"]
+  }
+}

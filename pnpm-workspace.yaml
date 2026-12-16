@@ -1,0 +1,6 @@
+# pnpm settings. This is a single package, not a workspace.
+
+# These install scripts aren't needed: the binaries come from optional dependencies.
+allowBuilds:
+  esbuild: false
+  workerd: false

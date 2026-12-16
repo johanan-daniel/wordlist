@@ -1,6 +1,6 @@
 # Phase 1: Foundation
 
-_Last updated: 2026-12-15. See [plan.md](plan.md) for the full design._
+_Last updated: 2026-12-16. See [plan.md](plan.md) for the full design._
 
 **(C)** marks tasks that could go to Claude. Everything else is by hand.
 
@@ -17,14 +17,14 @@ _Last updated: 2026-12-15. See [plan.md](plan.md) for the full design._
 
 ## 2. Project setup
 
-- [ ] Create `package.json`, with `packageManager` set to the pnpm version **(C)**
-- [ ] Set up Vite + React **(C)**
-- [ ] Set up Tailwind CSS **(C)**
-- [ ] Set up the Hono Worker and `wrangler.jsonc` **(C)**
-- [ ] Add separate TypeScript configs for client and server **(C)**
-- [ ] Add linting, including the rule that stops `client` and `server` importing from each other **(C)**
-- [ ] Set up Vitest **(C)**
-- [ ] Check that the frontend and API both run locally
+- [x] Create `package.json`, with `packageManager` set to the pnpm version **(C)**
+- [x] Set up Vite + React **(C)**
+- [x] Set up Tailwind CSS **(C)**
+- [x] Set up the Hono Worker and `wrangler.jsonc` **(C)**
+- [x] Add separate TypeScript configs for client and server **(C)**
+- [x] Add linting, including the rule that stops `client` and `server` importing from each other **(C)**
+- [x] Set up Vitest **(C)**
+- [x] Check that the frontend and API both run locally
 
 ## 3. Database
 
