@@ -28,14 +28,14 @@ _Last updated: 2026-12-16. See [plan.md](plan.md) for the full design._
 
 ## 3. Database
 
-- [ ] Write the six tables in `src/server/db/schema.ts`
-- [ ] Add the constraints:
-  - [ ] `words.word` is unique
-  - [ ] `users.email` is unique
-  - [ ] `list_definitions` has a composite primary key on `(list_id, definition_id)`
-  - [ ] Each user has only one default list (partial unique index)
-- [ ] Generate the first migration
-- [ ] Apply it to the local D1 database
+- [x] Write the six tables in `src/server/db/schema.ts`
+- [x] Add the constraints:
+  - [x] `words.word` is unique
+  - [x] `users.email` is unique
+  - [x] `list_definitions` has a composite primary key on `(list_id, definition_id)`
+  - [x] Each user has only one default list (partial unique index)
+- [x] Generate the first migration
+- [x] Apply it to the local D1 database
 
 ## 4. Login and first route
 
